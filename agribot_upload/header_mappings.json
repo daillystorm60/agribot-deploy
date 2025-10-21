@@ -1,0 +1,20 @@
+{
+  "1euzY-PLFwv1NNTX061ybCQ0YniEClKP9Vx_oD_tiPCU": {
+    "product": "Article",
+    "quantity": "Quantité",
+    "unit": "Quantité",
+    "price": "Prix",
+    "client": "Client",
+    "date": "Date",
+    "total": "Montant TTC"
+  },
+  "1rw0YurE-Po3fOLsdhSQgHmImHO2gNhdZSR8Qu32hPwM": {
+    "product": "Désignation ",
+    "unit": "Unité",
+    "price": "Prix Unitaire",
+    "quantity": null,
+    "client": null,
+    "date": null,
+    "total": null
+  }
+}
